@@ -1,1 +1,42 @@
-#footer{background:orange;}
+#footer{
+    background-color: #1C1525;
+    .inner-box {
+        @include flex-row;
+        padding: 70px 24px 50px;
+
+        @include mobile {
+            @include flex-column;
+            gap: 30px 0;
+            padding: 33px 22px 22px;
+        }
+    }
+
+    h6 {
+        display: inline-flex;
+        width: 200px;
+        height: 32px;
+        background-image: url('../images/common/logo.png');
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: left center;
+        text-indent: -999em;
+        line-height: 0;
+    }
+
+    address, p {
+        font-size: 14px;
+        font-weight: 300;
+        line-height: 148%;
+        color: rgba(256, 256, 256, 0.6);
+    }
+    .info {
+        @include flex-row;
+        gap: 0 20px;
+    }
+    .copyright {
+        margin-top: 34px;
+        @include mobile {
+            margin-top: 14px;
+        }
+    }
+}

@@ -1,1 +1,24 @@
-#navigation{background:skyblue;}
+#navigation{
+    color: white;
+    ul {
+        @include flex-row;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 0 40px;
+        height: 78px;
+        span {
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .active {
+            span {
+                color: #7C96FF;
+            }
+        }
+    }
+
+    @include mobile {
+        display: none;
+    }
+}

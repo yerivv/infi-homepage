@@ -1,20 +1,504 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    @@include('@@webRoot/_include/head.html',{
-        "title": "초기화면"
+    @@include('html/_include/head.html',{
+        "title": "(주)인피니어"
     })
-    @@include('@@webRoot/_include/library.html')
-    <script src="@@webRoot/js/ui.js"></script>
-    <script src="@@webRoot/js/develop.js"></script>
+    @@include('html/_include/library.html')
+    <script src="@@assetPath/js/ui.js"></script>
+    <script src="@@assetPath/js/develop.js"></script>
 </head>
 <body>
     <div id="app">
-        <a href="@@webRoot/main/main.html" class="site__map">MAIN</a><br>
-        <a href="@@webRoot/guide/guide.html" class="site__map">GUIDE</a><br>
+        @@include('html/_include/header.html')
+
+        <main id="container" class="container-main">
+            <section class="visual">
+                <div class="inner">
+                    <div class="typo">
+                        <p class="t1"><span>기술로 연결하고,</span> <span>신뢰로 완성합니다.</span></p>
+                        <p class="t2">Connect with <strong>technology,</strong> <br />complete with trust</p>
+                    </div>
+                </div>
+                <div class="deco">
+                    <div class="circle c1"></div>
+                    <div class="circle c2"></div>
+                    <div class="circle c3"></div>
+                </div>
+                <div class="curve">
+                    <svg viewBox="0 0 827 542" xmlns="http://www.w3.org/2000/svg">
+                        <path class="draw" pathLength="1000" d="M3 570.5C3.83333 449.5 68.1 217 318.5 255C631.5 302.5 850.5 113.5 860 0.5"/>
+                        <!-- <path class="wave" pathLength="1000" d="M3 570.5C3.83333 449.5 68.1 217 318.5 255C631.5 302.5 850.5 113.5 860 0.5"/> -->
+                    </svg>
+
+                    <div class="circle c4"></div>
+                    <div class="circle c5"></div>
+                </div>
+                <div class="marquee text t1">
+                    <span class="marquee-text">Connect with Technology, complete with trust</span>
+                </div>
+                <div class="marquee text t2">
+                    <span class="marquee-text">Technology</span>
+                </div>
+                <div class="marquee text t3">
+                    <span class="marquee-text">Technology</span>
+                </div>
+            </section>
+            <section id="portfolio" class="portfolio">
+                <div class="title">
+                    <span>RECENT PROJECTS</span>
+                    <h2>PORTFOLIO</h2>
+                    <div class="control">
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="cont">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-bizmall.png" alt="" /></div>
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #1B5BD4;">B2B E-Commerce</div>
+                                        <div class="name">GOLFZON BIZMALL</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li>외부 시스템과의 상품 연동 및 전시 제어</li>
+                                                <li>특정 회원을 위한 프로모션</li>
+                                                <li>개인정보 보호 및 관리 최적화</li>
+                                                <li>정산 그룹 관리 및 그룹 별 정산 고도화</li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <!-- <span class="mo">Mobile</span> -->
+                                                </div>
+                                                <a href="https://bizmall.golfzon.com/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-koreanairdfs.png" alt="" /></div>
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #5BA6D2;">B2C E-Commerce</div>
+                                        <div class="name">KOREAN AIR <br />SKY SHOP</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li></li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://www.koreanairdfs.com/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-nsmall.png" alt="" /></div>
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #DC0A0A;">B2C E-Commerce</div>
+                                        <div class="name">NS MALL</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li>메인 판매처(네이버, 쿠팡, 롯데쇼핑, SSG 등) 상품 연동</li>
+                                                <li>판매처 주문, 클레임, 정산 데이터 수집 연동</li>
+                                                <li>판매처에 대한 정산 기초 데이터 수집, 대사, 보정</li>
+                                                <li>상품, 주문, 클레임, 정산 연동 관제 시스템 구현</li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://m.nsmall.com/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-kdshop.png" alt="" /></div>
+
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #E8340C;">B2B E-Commerce</div>
+                                        <div class="name">KD-SHOP</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li></li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://kdshop.co.kr/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-skt.png" alt="" /></div>
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #3617CE;">B2C E-Commerce</div>
+                                        <div class="name">SKT UNIVERSE</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li>SKT 우주패스 구독, 배송 상품 모듈 구현</li>
+                                                <li>단독, 패키지, 묶음 등 맞춤형 상품 생성/관리</li>
+                                                <li>상품 구성에 따른 상품 전시 관리</li>
+                                                <li>구독 상품 상태(신규, 갱신, 중단, 퇴출) 별 대 고객 서비스 관리</li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <!-- <span class="pc">PC</span> -->
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://m.sktuniverse.co.kr/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-3.png" alt="" /></div>
+                                    
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #EC212B;">B2B E-Commerce</div>
+                                        <div class="name">LOTTE B2B</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li></li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://www.lotteb2b.com" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-platformshop.png" alt="" /></div>
+                                    <div class="card">
+                                        <div class="badge" style="background-color: #231F20;">B2C E-Commerce</div>
+                                        <div class="name">PLATFORM SHOP</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li>하나의 플랫폼에 다중 브랜드 상품/전시 관리</li>
+                                                <li>사이트 통합 회원관리(ON/OFF 회원 통합)</li>
+                                                <li>ON-OFFLINE 매장 재고 연동 서비스 구현</li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://platformshop.co.kr/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-hankgolf.png" alt="" /></div>
+                                    <div class="card">
+                                        <!-- <div class="badge" style="background-color: #231F20;">B2C E-Commerce</div> -->
+                                        <div class="name">HANKGOLF</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li>국내 1위 해외 골프 투어 브랜드</li>
+                                                <li>개인화 맞춤 투어 예약 서비스</li>
+                                                <li>회원권 중고 거래 시스템</li>
+                                                <li>골프 / 투어 별 UI/UX 제공</li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://www.hankgolf.com/" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="item">
+                                    <div class="imgs"><img src="@@assetPath/images/main/portfolio-wooribankdev.png" alt="" /></div>
+                                    <div class="card">
+                                        <!-- <div class="badge" style="background-color: #231F20;">B2C E-Commerce</div> -->
+                                        <div class="name">WOORIBANK DEV</div>
+                                        <div class="detail">
+                                            <ul>
+                                                <li>대 고객서비스 주요 서비스 개발 가이드</li>
+                                                <li>API 테스트 콘솔</li>
+                                                <li>다양한 업종 간 융합 비즈니스 모델 개발</li>
+                                            </ul>
+                                            <div class="info">
+                                                <div class="device">
+                                                    <span class="pc">PC</span>
+                                                    <span class="mo">Mobile</span>
+                                                </div>
+                                                <a href="https://developer.wooribank.com" target="_blank" class="link">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="partnership">
+                <div class="title">
+                    <!-- <h2>Growing together through trusted partnerships</h2> -->
+                    <h2>PARTNERSHIP</h2>
+                </div>
+                <div class="cont">
+                    <ul class="list">
+                        <li><img src="@@assetPath/images/main/partner-eds.png" alt="한국이디에스" /></li>
+                        <li><img src="@@assetPath/images/main/partner-pcn.png" alt="PCN" /></li>
+                        <li><img src="@@assetPath/images/main/partner-3top.png" alt="3TOP" /></li>
+                        <li><img src="@@assetPath/images/main/partner-cornerstone.png" alt="cornerstone" /></li>
+                        <li><img src="@@assetPath/images/main/partner-mirae.png" alt="미래아이엔티" /></li>
+                    </ul>
+                </div>
+            </section>
+            <section id="infinier" class="infinier">
+                <div class="title">
+                    <h2>
+                        각 분야의 최고 인재로 인피니어를 설립하였습니다.<br />
+                        긴밀하게 협력하여 고객 중심의 결과를 만들겠습니다.</h2>
+                </div>
+                <div class="cont">
+                    <div>
+                        <dl>
+                            <dt>CONSULTING</dt>
+                            <dd>고객의 비즈니스 과제를 심층 분석하고, 최적의 전략수립을 위한 전문 컨설팅 서비스를 제공합니다</dd>
+                        </dl>
+                    </div>
+                    <div>
+                        <dl>
+                            <dt>PLAN</dt>
+                            <dd>고객 요구사항을 체계적으로 분석하고, 사용자 중심의 사고와 명확한 전략을 바탕으로
+                                실질적인 비즈니스 가치를 실현하기 위한 설계를 진행합니다.</dd>
+                        </dl>
+                    </div>
+                    <div>
+                        <dl>
+                            <dt>FRONT END</dt>
+                            <dd>직관적이고 반응성 높은 인터페이스를 구현하여, 디자인과 기능 사이의 완벽한 균형을 추구합니다.</dd>
+                        </dl>
+                    </div>
+                    <div>
+                        <dl>
+                            <dt>FULL STACK</dt>
+                            <dd>프론트엔드부터 백엔드를 아우르는 통합 개발 역량으로 안정적이고 확장성 높은 시스템을 구현합니다.</dd>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+            <section id="introduce" class="introduce">
+                <div class="title">
+                    <h2>E-Commerce, Maintenance, R&D 세가지 핵심 영역에서<br />고객 맞춤형 디지털 솔루션을 제공합니다.</h2>
+                </div>
+                <div class="cont">
+                    <div>
+                        <strong>1</strong>
+                        <dl>
+                            <dt>SI E-Commerce</dt>
+                            <dd>높은 퍼포먼스와 유연한 확장성을 제공하는 고객 맞춤형 프로젝트를 수행합니다.</dd>
+                        </dl>
+                    </div>
+                    <div>
+                        <strong>2</strong>
+                        <dl>
+                            <dt>MAINTENENCE</dt>
+                            <dd>서비스 오픈 이후 변화하는 기술 환경에 민첩하게 대응하며, 안정적인 서비스와 동시에 고객 사용성을 높이는 서비스를 제공합니다.</dd>
+                        </dl>
+                    </div>
+                    <div>
+                        <strong>3</strong>
+                        <dl>
+                            <dt>R&D</dt>
+                            <dd>새로운 가능성을 탐구하고 고객 가치를 확장하기 위해 기술과 아이디어의 경계를 넓혀가는 연구개발에 힘쓰고 있습니다.</dd>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+            <section id="contactus" class="contactus">
+                <div class="title">
+                    <h2>CONTACT US</h2>
+                    <!-- <span>You can find us at our headquarters below.</span> -->
+                </div>
+
+                <div id="map" class="map-load"></div>
+                <div class="map-info">
+                    <dl>
+                        <dt>주소</dt>
+                        <dd>04793 서울시 성동구 성수일로8길 5 서울숲 SK V1 TOWER 1601호</dd>
+                    </dl>
+                    <dl>
+                        <dt>TEL</dt>
+                        <dd><a href="tel:02-6956-2380">02-6956-2380</a></dd>
+                    </dl>
+                    <dl>
+                        <dt>FAX</dt>
+                        <dd>02-6940-9347</dd>
+                    </dl>
+                    <dl>
+                        <dt>제휴 및 구축 문의</dt>
+                        <dd class="mail"><a href="mailto:infi@infi.co.kr">infi@infi.co.kr</a></dd>
+                    </dl>
+                </div>
+            </section>
+        </main>
+
+        @@include('html/_include/footer.html')
+
+        @@include('html/_include/foot.html')
     </div>
-    
+
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAYvvPr1-RdY3W3IamLo2RAGQGcUBiYDdc&loading=async&libraries=marker&callback=initMap">
+    </script>
+
     <script>
+        function initMap() {
+            const company = { lat: 37.547036, lng: 127.051406 };
+
+            const addressText = '04793 서울시 성동구 성수일로8길 5 서울숲 SK V1 TOWER 1601호'; // 표시할 주소
+            const placeName = '(주)인피니어'; // 선택: 장소명
+        
+            const map = new google.maps.Map(document.getElementById("map"), {
+                center: company,
+                zoom: 16,
+                mapId: "AIzaSyAYvvPr1-RdY3W3IamLo2RAGQGcUBiYDdc", // AdvancedMarkerElement 쓰려면 필요
+            });
+            
+            // ✅ google.maps.marker 네임스페이스에서 꺼내오기
+            const { PinElement, AdvancedMarkerElement } = google.maps.marker;
+
+            // 배경 커스텀 핀 만들기
+            const pin = new PinElement({
+                background: '#222',
+                borderColor: '#000',
+                //glyph: 'I',
+                glyphColor: 'white',
+                scale: 1.2,
+            });
+
+            const markerContent = document.createElement("div");
+            markerContent.style.position = "relative";
+            markerContent.style.display = "inline-block";
+            markerContent.style.textAlign = "center";
+
+            // 핀 아이콘
+            markerContent.appendChild(pin.element);
+
+            // 라벨 추가
+            const label = document.createElement("div");
+            label.textContent = "(주)인피니어";
+            label.style.position = "absolute";
+            label.style.top = "calc(100% + 3px)";
+            label.style.left = "50%";
+            label.style.transform = "translateX(-50%)";
+            label.style.backgroundColor = "#000";
+            label.style.padding = "2px 5px";
+            label.style.borderRadius = "5px";
+            label.style.color = "#fff";
+            label.style.fontSize = "12px";
+            label.style.fontWeight = "";
+            label.style.whiteSpace = "nowrap";
+            markerContent.appendChild(label);
+            
+            // 커스텀 마커 추가
+            const marker = new AdvancedMarkerElement({
+                position: company,
+                map,
+                content: markerContent,
+                
+            });
+
+            // 4) InfoWindow 하나만 만들어 재사용
+            const info = new google.maps.InfoWindow();
+
+            // 5) 마커 클릭 시 레이어(InfoWindow) 열기
+            marker.addListener('click', () => {
+                // Google 지도 링크 (문자열 직접 조합: 이벤트 타겟에 의존 X → href.split 에러 방지)
+                const q = encodeURIComponent(placeName ? `${placeName} ${addressText}` : addressText);
+                const viewUrl = `https://www.google.com/maps/search/?api=1&query=${q}`;
+                const viewLatLngUrl = `https://www.google.com/maps/search/?api=1&query=${company.lat},${company.lng}`;
+                const dirUrl = `https://www.google.com/maps/dir/?api=1&destination=${company.lat},${company.lng}`;
+
+                const content = `
+                    <div class="gm-card">
+                    <div class="gm-title">${placeName ? placeName : '위치 정보'}</div>
+                    <div class="gm-address">${addressText}</div>
+                    <div class="gm-actions" style="display:none">
+                        <a class="gm-btn" href="${viewUrl}" target="_blank" rel="noopener">지도에서 보기</a>
+                        <a class="gm-btn" href="${dirUrl}" target="_blank" rel="noopener">길찾기</a>
+                    </div>
+                    <div class="gm-note" style="display:none">* 좌표로 열기: <a href="${viewLatLngUrl}" target="_blank" rel="noopener">lat/lng</a></div>
+                    </div>
+                    <style>
+                    .gm-card{font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Apple SD Gothic Neo,Malgun Gothic,sans-serif;max-width:280px}
+                    .gm-title{font-weight:700;margin-bottom:4px}
+                    .gm-address{color:#444;margin-bottom:8px}
+                    .gm-actions{display:flex;gap:6px;margin-bottom:6px}
+                    .gm-btn{display:inline-block;padding:6px 10px;border:1px solid #ddd;border-radius:6px;text-decoration:none}
+                    .gm-btn:hover{background:#f3f3f3}
+                    .gm-note{font-size:12px;color:#666}
+                    </style>
+                `;
+
+                info.setContent(content);
+                info.setPosition(company);
+                info.open({ map });
+            });
+
+            // 6) 지도 클릭 시 인포윈도우 닫기 (선택)
+            map.addListener('click', () => info.close());
+        }
+    </script>
+
+    <script type="module">
+        import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs'
+    
+        const swiper1 = new Swiper('.portfolio .swiper', {
+            speed: 400,
+            slidesPerView: 1.3,
+            navigation: {
+                nextEl: ".portfolio .swiper-button-next",
+                prevEl: ".portfolio .swiper-button-prev",
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 'auto',
+                },
+                // 1024: {
+                //     slidesPerView: 4,
+                // },
+            }
+        });
     </script>
 </body>
 </html>

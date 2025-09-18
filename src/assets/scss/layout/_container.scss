@@ -4,7 +4,19 @@ body{@include mo-min-width;@include text;}
 
 #app{overflow:hidden;position:relative;}
 
-#container{position:relative;@include float-clear;
-    @include mobile{margin:20px auto;}
-    @include desktop{margin:40px auto;}
+#container{
+    position: relative;
+    @include float-clear;
+    min-height: 100svh;
+}
+
+.inner-box {
+    width: 100%;
+    min-width: auto;
+    max-width: none;
+    @include desktop {
+        min-width: $pc-width;
+        max-width: $pc-max-width;
+        margin: 0 auto;
+    }
 }

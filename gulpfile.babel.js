@@ -39,26 +39,26 @@ const ROUTES = {
 		CSS: DIR.SRC + 'assets/scss/**/*.{scss,css}',
 		LIB: DIR.SRC + 'assets/lib/**/*.*',
 		FONTS: DIR.SRC + 'assets/fonts/*.*',
-		IMAGE: DIR.SRC + 'assets/images/**/*.{gif,jpg,png}',
+		IMAGE: DIR.SRC + 'assets/images/**/*.{gif,jpg,png,svg}',
 		MEDIA: DIR.SRC + 'assets/media/**/*.*',
 	},
 	DEV: {
 		HTML: DIR.DEV,
-		JS: DIR.DEV + 'js/',
-		CSS: DIR.DEV + 'css/',
-		LIB: DIR.DEV + 'lib/',
-		FONTS: DIR.DEV + 'fonts/',
-		IMAGE: DIR.DEV + 'images/',
-		MEDIA: DIR.DEV + 'media/',
+		JS: DIR.DEV + 'static/js/',
+		CSS: DIR.DEV + 'static/css/',
+		LIB: DIR.DEV + 'static/lib/',
+		FONTS: DIR.DEV + 'static/fonts/',
+		IMAGE: DIR.DEV + 'static/images/',
+		MEDIA: DIR.DEV + 'static/media/',
 	},
 	BUILD: {
 		HTML: DIR.BUILD,
-		JS: DIR.BUILD + 'js/',
-		CSS: DIR.BUILD + 'css/',
-		LIB: DIR.BUILD + 'lib/',
-		FONTS: DIR.BUILD + 'fonts/',
-		IMAGE: DIR.BUILD + 'images/',
-		MEDIA: DIR.BUILD + 'media/',
+		JS: DIR.BUILD + 'static/js/',
+		CSS: DIR.BUILD + 'static/css/',
+		LIB: DIR.BUILD + 'static/lib/',
+		FONTS: DIR.BUILD + 'static/fonts/',
+		IMAGE: DIR.BUILD + 'static/images/',
+		MEDIA: DIR.BUILD + 'static/media/',
 	},
 };
 
@@ -108,7 +108,10 @@ const compile = {
 			.pipe(
 				include({
 					prefix: '@@',
-					basepath: '@file',
+					basepath: 'src',
+					context: {
+						assetPath: 'static'
+					}
 				})
 			)
 			.pipe(debug({ title: 'HTML Compile:' }))
@@ -116,7 +119,11 @@ const compile = {
 			.pipe(browserSync.reload({ stream: true }))
 			.on('end', () => {
 				if(mode == 'build') {
-					//deleteAsync([TASK.STATE + 'guide']);
+					deleteAsync([
+						TASK.STATE + 'guide',
+						TASK.STATE + 'modal',
+						TASK.STATE + 'popup'
+					]);
 				}
 				deleteAsync([TASK.STATE + '_include']);
 			});
